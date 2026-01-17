@@ -1,0 +1,8 @@
+
+{
+  "name": "Tournament Hub Pro",
+  "description": "A high-end, competitive tournament management and discovery platform with real-time tracking, AI-powered support, and integrated brackets.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
